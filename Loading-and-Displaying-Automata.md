@@ -1,5 +1,3 @@
-# Loading and Displaying Automata
-
 ## Choosing an Automata File
 In order to begin using this tool, the first step is to load up an automata to be displayed. There are a few ways to do this from the page header:
 1. __Uploading a file__ - The user can upload a file from their local computer that contains the automata data. Any properly formatted .anml or .mnrl file is acceptable and can be drag and dropped into the file selector or chosen manually.
