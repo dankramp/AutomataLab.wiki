@@ -8,18 +8,18 @@ In order to begin using this tool, the first step is to load up an automata to b
 ## Automata Constructor Options
 
 When an automata file is loaded, the user is prompted with the "Automata Constructor Options" dialog. This allows the user to add certain optimizations or construction constraints to the automata before displaying. The options have the following behavior:
-- __Global Optimization__ - Performs a left minimization of the automata to reduce STEs if possible
-- __Remove OR Gates__ - Drops OR gates from the graph as they are only beneficial in certain hardware and the automata functions without them
-- __Fan-In Limit__ - *(optional)* The maximum number of incoming connections an STE may have (must be greater than zero)
-- __Fan-Out Limit__ - *(optional)* The maximum number of outgoing connections an STE may have (must be greater than zero)
-- __Node Position Method__ - The method by which the STEs will be laid out on the screen
-  - *Default* - The default hierarchical positioning method
-  - *Custom JSON* - Allows the user to upload a custom JSON file containing the graph data - see *Editor Page* for more info
+- __Global Optimization__ - Performs a left minimization of the automata to reduce STEs if possible.
+- __Remove OR Gates__ - Drops OR gates from the graph as they are only beneficial in certain hardware and the automata functions without them.
+- __Fan-In Limit__ - *(optional)* The maximum number of incoming connections an STE may have (must be greater than zero).
+- __Fan-Out Limit__ - *(optional)* The maximum number of outgoing connections an STE may have (must be greater than zero).
+- __Node Position Method__ - The method by which the STEs will be laid out on the screen:
+  - *Default* - The default hierarchical positioning method.
+  - *Custom JSON* - Allows the user to upload a custom JSON file containing the graph data. __Make sure this file contains all the same nodes and edges as the automata file being uploaded or else it will not behave properly. See [Editor Mode](https://github.com/dankramp/ANMLViewer/wiki/Editor-Mode) for information on generating a JSON file.
 
 Additionally, if loading an ANMLZoo file via a URL, the construction settings can be automatically added via queries as well. Constructing an ANMLZoo file will append the appropriate construction settings to the URL. The syntax for settings is as follows *(all are optional)*:
-- `o=optCode` where optCode is a two-bit number representing the global optimization and OR gate removal in that order. (ex. `o=01` does not perform global optimization but does remove OR gates)
-- `fi=#` where '#' is the numerical fan-in limit (ex. `fi=5` applies a fan-in limit of 5)
-- `fo=#` where '#' is the numerical fan-out limit (ex. `fo=3` applies a fan-out limit of 3)
+- `o=optCode` where optCode is a two-bit number representing the global optimization and OR gate removal in that order. (ex. `o=01` does not perform global optimization but does remove OR gates).
+- `fi=#` where '#' is the numerical fan-in limit (ex. `fi=5` applies a fan-in limit of 5).
+- `fo=#` where '#' is the numerical fan-out limit (ex. `fo=3` applies a fan-out limit of 3).
 
 
 The automata file may be changed at any time and will update without page refresh when a new file is uploaded. Once an automata is displayed, the user can zoom in and out using the scroll wheel or default zooming method of their device, and pan around by clicking and dragging the screen. 
