@@ -1,6 +1,6 @@
 ## Entering Editor Mode
 
-The user may enter or exit Editor Mode by right clicking the stage (non-graph) area and choosing "Toggle Editor Mode". When in Editor Mode, the background color becomes a light yellow color and the *Simulation Tools* tab is removed and replaced by the *Editor Tools* tab. The colors of the STEs are reverted to the original non-active STE colors and the character stream is disabled. When exiting Editor Mode, the look is returned to normal and to the current simulation index unless the automata structure has been altered in any way, in which case the simulation is reset.
+The user may enter or exit Editor Mode by right clicking the stage (non-graph) area and choosing "Toggle Editor Mode". When in Editor Mode, the background color becomes a light yellow color and the [Simulation Tools](https://github.com/dankramp/ANMLViewer/wiki/Simulating-Automata#simulation-tools) tab is removed and replaced by the [Editor Tools](https://github.com/dankramp/ANMLViewer/wiki/Editor-Mode#editor-tools) tab. The colors of the STEs are reverted to the original non-active STE colors and the character stream is disabled. When exiting Editor Mode, the look is returned to normal and to the current simulation index unless the automata structure has been altered in any way, in which case the simulation is reset.
 
 ## On-Screen Functionality
 
@@ -9,9 +9,9 @@ The user has a number of options for editing the automata in stage:
   - *Add STE* - Opens dialog allowing the user to enter a required ID and symbol set, as well as optional start type and report code. The ID must be unique to the automata. The STE is placed where the user clicks next.
   - *Show All Nodes* - Reveals all hidden nodes.
   - *Toggle Editor Mode* - Exits Editor Mode.
-  - *Reset Camera* - Resets the viewport (same functionality as "Reset Camera" in *Graph Settings*).
+  - *Reset Camera* - Resets the viewport (same functionality as "Reset Camera" in [Graph Settings](https://github.com/dankramp/ANMLViewer/wiki/Loading-and-Displaying-Automata#graph-settings)).
   - *- Print All Node Data -* - Logs the data of every node in the graph to the browser's console. Useful in debugging JavaScript. \*\*NOT RECOMMENDED FOR LARGE GRAPHS\*\*
-- __Left-Clicking Node__ - Allows the user to click and drag all selected nodes to a new position. Node selection methods are described below in *Editor Tools*.
+- __Left-Clicking Node__ - Allows the user to click and drag all selected nodes to a new position. Node selection methods are described below in [Editor Tools](https://github.com/dankramp/ANMLViewer/wiki/Editor-Mode#editor-tools).
 - __Right-Clicking Node__ - In addition to basic STE information, this provides the user with a few options:
   - *Add Outgoing Connection* - Creates a connection from the selected STE to the next one clicked. If the user does not click an STE next, the connection is not added. The user may also click the same node to add a self-loop.
   - *Change Data* - Opens a dialog similar to the "Create STE" dialog, loaded with the STE's data. Allows the user to edit any or all of the data and behavior of the STE.
