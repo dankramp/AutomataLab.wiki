@@ -1,6 +1,6 @@
 ## Entering Simulation Mode
 
-In order to enter simulation mode, the user must load both a valid automata and input file. The simulation is started by clicking the large __"Simulate >>"__ button in the page header. Immediately, the automata is simulated over the first 100 characters and its results are stored in a local cache (see below). The automata on screen is then updated so that its colors match the color scheme for activated, enabled, and reporting STEs according to the *Graph Legend*. 
+In order to enter simulation mode, the user must load both a valid automata and input file. The simulation is started by clicking the large __"Simulate >>"__ button in the page header. Immediately, the automata is simulated over the first 100 characters and its results are stored in a local cache (see below). The automata on screen is then updated so that its colors match the color scheme for activated, enabled, and reporting STEs according to the [graph legend](https://github.com/dankramp/ANMLViewer/wiki/Loading-and-Displaying-Automata#graph-settings). 
 
 ## Simulation Cache
 
