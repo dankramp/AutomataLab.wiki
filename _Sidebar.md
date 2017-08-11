@@ -5,7 +5,7 @@
 * [[Simulating Automata]]
 * [[Editor Mode]]
 # How To Code
-## C\+\+
+### C\+\+
 * [[Editing Elements With Wt]]
-## JavaScript
+### JavaScript
 * [[Sigma]]
