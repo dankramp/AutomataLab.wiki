@@ -7,5 +7,7 @@
 # How To Code
 ### C\+\+
 * [[Editing Elements With Wt]]
+* [[Sigma JSON Writer]]
 ### JavaScript
 * [[Sigma]]
+* [[Global Settings]]
