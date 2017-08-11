@@ -4,3 +4,8 @@
 * [[Input File]]
 * [[Simulating Automata]]
 * [[Editor Mode]]
+# How To Code
+## C\+\+
+* [[Editing Elements With Wt]]
+## JavaScript
+* [[Sigma]]
