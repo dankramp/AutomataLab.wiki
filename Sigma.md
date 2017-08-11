@@ -1,6 +1,6 @@
 ## Sigma.js
 
-The primary JavaScript library that controls the graph display is [Sigma.js](https://github.com/jacomyal/sigma.js). It is a highly customizable tool that displays the graph from JSON data provided by the *Sigma JSON Writer*. All of the code for implementing Sigma is found in the file __js/sigma_script.js__ and is thoroughly documented according to [JSDoc](http://usejsdoc.org/) standards. The functions are organized under unique headers by their purpose and are explained below by their corresponding header in the file:
+The primary JavaScript library that controls the graph display is [Sigma.js](https://github.com/jacomyal/sigma.js). It is a highly customizable tool that displays the graph from JSON data provided by the [Sigma JSON Writer](https://github.com/dankramp/ANMLViewer/wiki/Sigma-JSON-Writer). All of the code for implementing Sigma is found in the file __js/sigma_script.js__ and is thoroughly documented according to [JSDoc](http://usejsdoc.org/) standards. The functions are organized under unique headers by their purpose and are explained below by their corresponding header in the file:
 
 ### Sigma Functions
 These are functions that are added directly to Sigma's graph class so they can take advantage of private data structures such as the neighbor indices. These must be done before the Sigma instance is declared so that it may access these methods.
@@ -18,10 +18,10 @@ These functions pertain to storing simulated data in the cache, accessing that d
 - `updateGraph(updateJson)` takes in a JSON graph object from the cache and updates its graph with the data. To minimize time and space requirements, the cache JSON data only contains information on STEs that show activity in that particular cycle. The nodes and edges that are changed are stored in 'changedGraph' and when another cycle is loaded, only the nodes and edges in 'changedGraph' are reverted to their original color.
 
 ### Graph Manipulation Functions
-These are the functions for changing the graph look via the "Graph Settings" tab. They respond to slider changes and resetting the camera when triggered.
+These are the functions for changing the graph look via the [Graph Settings](https://github.com/dankramp/ANMLViewer/wiki/Loading-and-Displaying-Automata#graph-settings) tab. They respond to slider changes and resetting the camera when triggered.
 
 ### Editor Mode Functions
-This section includes the functions that handle events in Editor Mode. The most significant function in this section is `toggleEditorMode()`. When the user toggles into Editor Mode, the biggest change is that the renderer switches from WebGL to Canvas. The WebGL renderer is faster and is better for handling large scale graphs like when simulating, but does not provide the same interactivity as Canvas that is necessary for Editor Mode. 
+This section includes the functions that handle events in [Editor Mode](https://github.com/dankramp/ANMLViewer/wiki/Editor-Mode). The most significant function in this section is `toggleEditorMode()`. When the user toggles into Editor Mode, the biggest change is that the renderer switches from WebGL to Canvas. The WebGL renderer is faster and is better for handling large scale graphs like when simulating, but does not provide the same interactivity as Canvas that is necessary for Editor Mode. 
 
 Additionally, autoscaling is switched off when entering Editor Mode because it makes it more difficult to move nodes around. To counter the effect this would have on graph appearance during the switch, the same mechanics used to autoscale normally are applied to the graph in the new renderer so the transition is seamless, and is reversed when exiting Editor Mode. Also, the camera reset method in Editor Mode applies the same autoscale mechanics so it serves the same function in both modes. 
 
